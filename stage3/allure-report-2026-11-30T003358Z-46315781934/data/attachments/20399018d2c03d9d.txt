@@ -1,0 +1,1 @@
+ORDER 1689828720 RESPONSE 400 {'code': 400, 'detail': 'validation failure list:\nproducts in body is required', 'message': 'validation failed', 'message_loc': 'Ошибка валидации запроса (rid: 653097502)', 'rid': '653097502'}
