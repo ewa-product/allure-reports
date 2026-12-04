@@ -1,2 +1,0 @@
-MDL_MINIMUM_ERROR BalanceTypeBonus Сумма перевода меньше минимальной (22 L) (rid: 202313724)
-MDL_MINIMUM_ERROR BalanceTypeGift Сумма перевода меньше минимальной (22 L) (rid: 46144164)

@@ -1,0 +1,34 @@
+
+[DBG][STEP] Pick seed from /products/list for stock_id=1
+
+[DBG][HTTP] GET /products/list: status=200
+[DBG][HTTP] GET /products/list: payload.type=<class 'list'>
+[DBG][HTTP] GET /products/list: response.text[0:1200]='[{"attributes":{"packaging":"packaging_1cef74dd","subtitle":"subtitle_e384518a","title_power":"title_power_c18631f9"},"categories":["Category_79cba7f0"],"category_ids":[497],"category_positions":[],"certificates":[],"f_rgba_small_circle":"f_rgba_87d09fbc","id":1459,"key_features":"key_features_53f39b65","link_compatibility_table":"link_9ac33d3a","long_description":"long_description_746b099d","name":"name_61dd6c9b","name_rgba":"name_9b2fc876","product_review":{"pdf_url":"","review_link":"","thumbnail_url":""},"product_type":"regular","referrer_link":"https://dev.ewaproduct.com/product/1459?purchase_ref_id=1409430619","rgba_big_circle":"rgba_6d7ec028","s_rgba_small_circle":"s_rgba_4bb39272","short_description":"short_description_f30a24a8","show_in_search":false,"single_item":{"item":{"article":"gw0_art_1796339378925605_23c282","availability":[{"is_visible":true,"left_in_stock":10,"stock_id":1}],"bonus_price":100,"height":100,"id":6424,"images":null,"inner_items":null,"is_black_friday":true,"length":100,"media":null,"name":"","prices":[{"bonus_price":100,"iso_code":"643","price":1000,"stock_id":1}],"prohibited_countries_ids":[],"type":"product","visible":true,"volume":100000,"weight":'
+[DBG][API] Picked cart-valid quantity-2 seed for DB preparation: product_id=1459, item_id=6424, slot={'is_visible': True, 'left_in_stock': 10, 'stock_id': 1}
+
+[DBG][STEP] Seed DB availability exclusive for item_id=6424 (product_id=1459)
+[DBG][DB] availability_items(stock_id=1, item_id=6424) = (1, 6424, 10, 0, 0, False, True, True, True)
+
+[DBG][HTTP] GET profile: status=200
+[DBG][HTTP] GET profile: payload.keys=['birthday', 'can_fake_delivery', 'can_group_order', 'city', 'city_data', 'country', 'country_data', 'email', 'exclude_promo_from_client_cashback', 'id', 'is_chat_available', 'is_city_guessed', 'is_ebilet_enabled', 'is_new', 'is_withdrawal_limit', 'legal_status', 'login', 'name', 'phone', 'purchase_link', 'region_data', 'register_date', 'register_date_unix', 'role', 'sex', 'support_chat_ai', 'surname', 'users_socials_new', 'visible_id']
+[DBG][HTTP] GET profile: response.text[0:1200]='{"birthday":{"day":1,"month":1,"year":1990},"can_fake_delivery":true,"can_group_order":true,"city":"Яблоновский","city_data":{"delivery_methods":[{"is_courier":true,"method":"RuPost"}],"has_hybrid_warehouse":false,"id":1,"is_pvz_available":false,"localized_name":"Яблоновский","name":"Яблоновский"},"country":"Россия","country_data":{"delivery_methods":[],"id":1,"is_eaeu":true,"is_region_available":true,"iso_code":"","localized_name":"Россия","name":"Россия"},"email":"autotest_account_175483e902e642f1afa54495043159bd_470955@example.com","exclude_promo_from_client_cashback":false,"id":470955,"is_chat_available":false,"is_city_guessed":true,"is_ebilet_enabled":true,"is_new":true,"is_withdrawal_limit":true,"legal_status":"Individual","login":"autotest_account_175483e902e642f1afa54495043159bd_470955_member","name":"Autotest","phone":"79006514841","purchase_link":"https://dev.ewaproduct.com/shop?purchase_ref_id=1409430619","region_data":{},"register_date":{"day":3,"month":12,"year":2026},"register_date_unix":1796339561242,"role":"RolePartner","sex":"None","support_chat_ai":true,"surname":"autotest_account_175483e902e642f1afa54495043159bd","users_socials_new":[{"image":"https://cdn.ewaprod'
+
+[DBG] stock_id=1, product_id=1459, item_id=6424, minion_id=470955, url=/cart/update?stock_id=1
+
+[DBG][STEP] DB check availability before request
+[DBG][DB] availability_items(stock_id=1, item_id=6424) = (1, 6424, 10, 0, 0, False, True, True, True)
+
+[DBG][STEP] Force no permission: minion_id=470955, item_id=6424
+
+[DBG][HTTP] ADMIN delete permission: status=404
+[DBG][HTTP] ADMIN delete permission: payload.keys=['status_code', 'error']
+[DBG][HTTP] ADMIN delete permission: response.text[0:1200]='{"code":404,"message":"not found","message_loc":"Не найдено (rid: 4281234832)","rid":"4281234832"}\n'
+[DBG][DB] exclusive_preorder_permissions(minion_id=470955, item_id=6424) = None
+
+[DBG][STEP] POST /cart/update without permission (expect 400)
+
+[DBG][HTTP] cart/update add exclusive without permission: status=200
+[DBG][HTTP] cart/update add exclusive without permission: payload.keys=['advance_costs', 'alternative_stock', 'city', 'client_cashback_percentage', 'country', 'currency_id', 'currency_id_int', 'free_delivery_stock', 'free_delivery_stocks', 'free_shipping', 'gift_items', 'gift_items_products_structs', 'has_bonus_payment_disabled_items', 'id', 'is_access_stock', 'is_alternative_stock_selected', 'is_city_guessed', 'is_country_delivery_closed', 'is_delivery_from_pvz', 'is_digital_only', 'is_international_delivery', 'is_pvz_priority', 'is_pvz_priority_saved', 'items', 'items_count', 'items_products_structs', 'orders_payable', 'region', 'stock', 'user_country', 'user_country_id']
+[DBG][HTTP] cart/update add exclusive without permission: response.text[0:1200]='{"advance_costs":[{"currency_id":643,"delivery_date":"2026-12-10","dpd_kind":"DPDDeliveryKindNone","has_part_of_order":true,"is_free_delivery":false,"max_period":6,"method":"Boxberry","min_period":6,"old_price":null,"out_of_stock_product_names":"name_61dd6c9b","out_of_stock_products":[{"count":1,"item_id":6424}],"planned_shipment_date":"2026-12-07","price":28600,"rupost_courier_kind":"RupostCourierDeliveryNone","rupost_international_kind":"RupostInternationalDeliveryNone","rupost_to_office_kind":"RupostOfficeDeliveryNone","source_stock_id":2},{"country_id_to":1,"currency_id":643,"delivery_date":"2026-12-10","dpd_kind":"DPDDeliveryKindNone","has_part_of_order":true,"is_free_delivery":false,"max_period":7,"method":"Cdek","min_period":6,"old_price":null,"out_of_stock_product_names":"name_61dd6c9b","out_of_stock_products":[{"count":1,"item_id":6424}],"planned_shipment_date":"2026-12-07","price":47300,"rupost_courier_kind":"RupostCourierDeliveryNone","rupost_international_kind":"RupostInternationalDeliveryNone","rupost_to_office_kind":"RupostOfficeDeliveryNone","source_stock_id":2},{"country_id_to":1,"currency_id":643,"delivery_date":"2026-12-10","dpd_kind":"DPDDeliveryKindNone","has_pa'
+
+[DBG][STEP] Restore DB availability for item_id=6424

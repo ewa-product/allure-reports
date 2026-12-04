@@ -1,3 +1,0 @@
-[parallel upload] before=19, statuses=[200, 400], pending_after=20, photo_ids=[48, None]
-[parallel upload] before=19, statuses=[200, 400], pending_after=20, photo_ids=[49, None]
-[parallel upload] before=19, statuses=[200, 400], pending_after=20, photo_ids=[50, None]

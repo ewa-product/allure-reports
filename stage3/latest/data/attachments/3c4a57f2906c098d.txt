@@ -1,4 +1,0 @@
-
-PARTNER ID: 526967
-RESPONSE client_role: RolePartner
-MAIN ORDER client_id: 526967

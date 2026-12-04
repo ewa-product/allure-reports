@@ -1,0 +1,3 @@
+[GROUP_ORDER_DELIVERY][\u0425\u0430\u0431\u0430\u0440\u043e\u0432\u0441\u043a][pick_accessible_item] status=200
+[GROUP_ORDER_DELIVERY][\u0425\u0430\u0431\u0430\u0440\u043e\u0432\u0441\u043a][pick_accessible_item] payload={'stock_id': 108, 'city_id': 27039}
+[GROUP_ORDER_DELIVERY][\u0425\u0430\u0431\u0430\u0440\u043e\u0432\u0441\u043a][pick_accessible_item] response={'item_id': 6528}

@@ -1,0 +1,4 @@
+
+PARTNER ID: 523349
+RESPONSE client_role: RolePartner
+MAIN ORDER client_id: 523349

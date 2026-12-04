@@ -1,1 +1,0 @@
-[AUTH REFRESH] POST /account/update_avatar got 401 wrong secret; worker=gw2

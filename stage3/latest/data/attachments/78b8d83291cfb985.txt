@@ -1,7 +1,0 @@
-[EXIF regression] raw=(3000, 4000), orientation=1, thumbnail=(480, 640)
-[EXIF regression] raw=(4000, 3000), orientation=6, thumbnail=(480, 640)
-[EXIF regression] raw=(3000, 4000), orientation=5, thumbnail=(480, 360)
-[EXIF regression] raw=(3000, 4000), orientation=6, thumbnail=(480, 360)
-[EXIF regression] raw=(3000, 4000), orientation=7, thumbnail=(480, 360)
-[EXIF regression] raw=(3000, 4000), orientation=8, thumbnail=(480, 360)
-[EXIF regression] raw=(80, 1200), orientation=6, thumbnail=(480, 32)
