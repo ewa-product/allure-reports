@@ -1,0 +1,6 @@
+ACCOUNT_READY otp_browser_repro {"id": 524291, "visible_id": 1455107531, "login": "qa10239_otp_browser_repro_524291", "role": 2, "email": "autotest_IT10239_b49c091581bf440fa9ffac1e47220393_524291@example.com", "phone": "79005156221"}
+OTP_RECHECK first use 200 expected 200
+OTP_RECHECK same OTP with retained cookies and valid Authorization 401 expected 401
+OTP_RECHECK explicit logout 200 expected 200
+OTP_RECHECK same OTP after logout with fresh HTTP session 401 expected 401
+OTP_RECHECK new OTP by login 200 expected 200
