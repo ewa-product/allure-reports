@@ -1,4 +1,0 @@
-
-PARTNER ID: 744166
-RESPONSE client_role: RolePartner
-MAIN ORDER client_id: 744166

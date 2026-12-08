@@ -1,0 +1,4 @@
+
+PARTNER ID: 597204
+RESPONSE client_role: RolePartner
+MAIN ORDER client_id: 597204
