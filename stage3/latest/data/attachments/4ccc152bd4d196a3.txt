@@ -1,4 +1,0 @@
-
-PARTNER ID: 523447
-RESPONSE client_role: RolePartner
-MAIN ORDER client_id: 523447
