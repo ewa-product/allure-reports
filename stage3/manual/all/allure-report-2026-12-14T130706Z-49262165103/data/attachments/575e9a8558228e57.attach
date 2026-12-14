@@ -1,0 +1,1 @@
+GET /api/v2/products/list_all: product_id=1077, variable_item.items[].article=20-0043. Подсказка при поиске по ID: Контент Буст · #1077

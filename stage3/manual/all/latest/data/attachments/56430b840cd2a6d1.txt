@@ -1,0 +1,13 @@
+[DEBUG] OPEN_WS_AND_AUTH: open ws...
+
+[DEBUG] SIMPLE_WS url='wss://stage3.ewaproduct.com/ws' -> host='stage3.ewaproduct.com', port=443, path='/ws/', secure=True, origin='https://stage3.ewaproduct.com'
+
+[DEBUG] OPEN_WS_AND_AUTH: ws connected, send login...
+[DEBUG] OPEN_WS_AND_AUTH: login success, subscribe_chat...
+[DEBUG] OPEN_WS_AND_AUTH: subscribe_chat success
+
+WS SENT: {'message': 'tag где мой заказ?', 'client_uuid': 'e74de3ba-1918-4204-a1a6-004bbf9bd4c8', 'tag_type': 'tag_products'}
+
+
+REST FOUND: {'blocks': {'events': [], 'list_reasons_for_order_return': None, 'orders': [], 'products': [], 'pvzs': [], 'tags': []}, 'client_uuid': 'e74de3ba-1918-4204-a1a6-004bbf9bd4c8', 'created_at': '2026-12-14T10:28:36.339Z', 'is_bot_answer': False, 'message': 'tag где мой заказ?', 'owner_user_id': 478662, 'user_intent_tag': {'id': 21, 'text': '🛍 Продукты', 'type': 'tag_products', 'user_role_id': 2}, 'uuid': '6e3d6521-8bfb-428b-818b-a24adf3d2e9b'}
+
