@@ -1,0 +1,1 @@
+{"endpoint": "/admin/accrue_gold_pro_gift", "id": 454656, "visible_id": 1544148557, "control_id": 454662, "before": {"454656": ["GradeActivePartner", false, "0", "0", 0, 0], "454662": ["GradePassivePartner", false, "0", "0", 0, 0]}, "after": {"454656": ["GradeActivePartner", false, "0", "0", 0, 0], "454662": ["GradePassivePartner", false, "0", "0", 0, 0]}}

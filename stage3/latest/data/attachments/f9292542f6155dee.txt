@@ -1,4 +1,0 @@
-
-PARTNER ID: 523633
-RESPONSE client_role: RolePartner
-MAIN ORDER client_id: 523633
