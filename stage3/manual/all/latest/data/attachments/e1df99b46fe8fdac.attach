@@ -1,0 +1,1 @@
+POST /api/reviews/update, product_id=1066, HTTP 200

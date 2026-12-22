@@ -1,0 +1,4 @@
+
+PARTNER ID: 524106
+RESPONSE client_role: RolePartner
+MAIN ORDER client_id: 524106
