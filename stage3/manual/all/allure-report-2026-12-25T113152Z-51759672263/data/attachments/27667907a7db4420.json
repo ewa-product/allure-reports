@@ -1,0 +1,20 @@
+{
+  "screen": "/main/whats-new/169",
+  "upstream_status": 204,
+  "browser_status": 502,
+  "after_error": [
+    "C · autotest_13263_b2e048f1",
+    "A · autotest_13263_b2e048f1",
+    "B · autotest_13263_b2e048f1"
+  ],
+  "server_order": [
+    "C · autotest_13263_b2e048f1",
+    "A · autotest_13263_b2e048f1",
+    "B · autotest_13263_b2e048f1"
+  ],
+  "after_reopen": [
+    "C · autotest_13263_b2e048f1",
+    "A · autotest_13263_b2e048f1",
+    "B · autotest_13263_b2e048f1"
+  ]
+}

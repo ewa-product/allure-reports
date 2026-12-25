@@ -1,0 +1,1 @@
+{"partner_id": 531658, "transactions": [[23847, 1800, "Начальный баланс", "manual_correction", null], [23848, -1200, "Исправление суммы за период", "manual_correction", null], [23849, 250, "Начисление по заявлению", "manual_correction", null], [23850, -250, "Отмена ошибочного начисления", "reversal", 23849]], "balance": 600, "total": 4}
