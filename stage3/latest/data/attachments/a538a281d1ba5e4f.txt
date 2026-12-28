@@ -1,0 +1,1 @@
+INDEXES [('minions_email_index', True, True, 'CREATE INDEX minions_email_index ON public.minions USING btree (email)'), ('minions_phone_index', True, True, 'CREATE INDEX minions_phone_index ON public.minions USING btree (phone)')]

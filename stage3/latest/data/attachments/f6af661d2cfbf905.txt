@@ -1,1 +1,0 @@
-ACCOUNT_READY support {"id": 453750, "visible_id": 568445246, "login": "qa10239_support_453750", "role": 2, "email": "autotest_IT10239_5bcee764ae4f43a780f012494a57720c_453750@example.com", "phone": "79007297512"}

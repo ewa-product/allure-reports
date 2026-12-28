@@ -1,0 +1,20 @@
+{
+  "screen": "/main/whats-new/98",
+  "upstream_status": 204,
+  "browser_status": 502,
+  "after_error": [
+    "C · autotest_13263_18407ffb",
+    "A · autotest_13263_18407ffb",
+    "B · autotest_13263_18407ffb"
+  ],
+  "server_order": [
+    "C · autotest_13263_18407ffb",
+    "A · autotest_13263_18407ffb",
+    "B · autotest_13263_18407ffb"
+  ],
+  "after_reopen": [
+    "C · autotest_13263_18407ffb",
+    "A · autotest_13263_18407ffb",
+    "B · autotest_13263_18407ffb"
+  ]
+}

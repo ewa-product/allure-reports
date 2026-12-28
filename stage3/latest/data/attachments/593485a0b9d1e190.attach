@@ -1,0 +1,1 @@
+POST /api/reviews/create, product_id=1047, HTTP 200

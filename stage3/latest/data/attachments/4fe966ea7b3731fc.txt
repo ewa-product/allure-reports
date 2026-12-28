@@ -1,4 +1,0 @@
-
-PARTNER ID: 523520
-RESPONSE client_role: RolePartner
-MAIN ORDER client_id: 523520
