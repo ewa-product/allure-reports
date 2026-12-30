@@ -1,0 +1,20 @@
+{
+  "screen": "/main/sliders/162",
+  "upstream_status": 204,
+  "browser_status": 502,
+  "after_error": [
+    "C · autotest_13263_8f5a22fd",
+    "A · autotest_13263_8f5a22fd",
+    "B · autotest_13263_8f5a22fd"
+  ],
+  "server_order": [
+    "C · autotest_13263_8f5a22fd",
+    "A · autotest_13263_8f5a22fd",
+    "B · autotest_13263_8f5a22fd"
+  ],
+  "after_reopen": [
+    "C · autotest_13263_8f5a22fd",
+    "A · autotest_13263_8f5a22fd",
+    "B · autotest_13263_8f5a22fd"
+  ]
+}

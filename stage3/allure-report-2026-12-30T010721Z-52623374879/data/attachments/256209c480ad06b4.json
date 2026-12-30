@@ -1,0 +1,43 @@
+{
+  "release": 73,
+  "before_toggle": [
+    [
+      73,
+      1,
+      true
+    ],
+    [
+      71,
+      2,
+      true
+    ],
+    [
+      72,
+      3,
+      true
+    ]
+  ],
+  "toggle_sort_order": null,
+  "after_toggle": [
+    [
+      73,
+      1,
+      false
+    ],
+    [
+      71,
+      2,
+      true
+    ],
+    [
+      72,
+      3,
+      true
+    ]
+  ],
+  "after_reopen": [
+    "C · autotest_13263_7e23d4a7",
+    "A · autotest_13263_7e23d4a7",
+    "B · autotest_13263_7e23d4a7"
+  ]
+}
