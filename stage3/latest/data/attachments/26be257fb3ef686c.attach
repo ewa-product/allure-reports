@@ -1,0 +1,5 @@
+До: https://admin-stage3.ewaproduct.com/main/events?anchor=1798750800000&event=new
+После: https://admin-stage3.ewaproduct.com/main/events/categories
+Диалоги: 1
+Черновик: autotest_13221_376ec1024478
+Нативные диалоги: ['beforeunload']

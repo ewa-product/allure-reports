@@ -1,0 +1,17 @@
+ACCOUNT_READY validation {"id": 453458, "visible_id": 6919603, "login": "qa10239_validation_453458", "role": 2, "email": "autotest_IT10239_d0f5ee0f2bfa4a84943c61e1fbf2ae87_453458@example.com", "phone": "79004218548"}
+UPDATE 2 '79123456789' 400 login is not in latin
+UPDATE 2 'иван' 400 login is not in latin
+UPDATE 2 '-abc' 400 login is not in latin
+UPDATE 2 'abc_' 400 login is not in latin
+UPDATE 2 '_abc' 400 login is not in latin
+UPDATE 2 'abc-' 400 login is not in latin
+UPDATE 2 'a.b' 400 login is not in latin
+UPDATE 2 'a b' 400 login is not in latin
+UPDATE 2 '' 400 login is not in latin
+UPDATE 2 'IVan_453458' 200 None
+UPDATE 2 '1abc453458' 200 None
+UPDATE 2 'a-b_453458' 200 None
+UPDATE 2 'Müller453458' 200 None
+UPDATE 2 'a٣453458' 200 None
+UPDATE 2 '  6919603  ' 200 None
+UPDATE 2 '  iVAN.pETROV453458  ' 200 None
